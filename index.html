@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✨ My To-Do List</h1>
+            <p>Stay organized and get things done!</p>
+        </div>
+
+        <div class="input-section">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="What do you need to do today?"
+                    maxlength="200"
+                >
+                <button id="addBtn">Add Task</button>
+            </div>
+        </div>
+
+        <div class="tasks-section">
+            <div class="task-stats">
+                <span>Total Tasks: <strong id="totalTasks">0</strong></span>
+                <span>Completed: <strong id="completedTasks">0</strong></span>
+                <span>Remaining: <strong id="remainingTasks">0</strong></span>
+            </div>
+            <ul id="taskList"></ul>
+            <div id="emptyState" class="empty-state">
+                <div style="font-size: 4rem; margin-bottom: 20px;">📝</div>
+                <h3>No tasks yet!</h3>
+                <p>Add your first task above to get started.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
